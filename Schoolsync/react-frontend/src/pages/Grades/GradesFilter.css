@@ -1,0 +1,84 @@
+.main {
+    margin-left: 220px;
+    padding: 40px;
+    flex: 1;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #2f855a;
+}
+
+h3 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+.card-list {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.card-list .card {
+    width: 300px;
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    text-decoration: none;
+    color: #2f855a;
+    font-weight: bold;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    transition: 0.2s ease;
+    margin-left: 200px;
+}
+
+.card-list .card:hover {
+    background-color: #e6f5ec;
+    border-color: #2f855a;
+}
+
+.student-table {
+    width: 100%;
+    max-width: 800px;
+    min-width: 200px;
+    border-collapse: collapse;
+    margin-top: 20px;
+    margin-left: 150px;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.student-table th,
+.student-table td {
+    border: 1px solid #ddd;
+    padding: 12px 15px;
+    text-align: left;
+}
+
+.student-table th {
+    background-color: #2f855a;
+    color: white;
+}
+
+.student-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.view-link {
+    color: #2f855a;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.view-link:hover {
+    text-decoration: underline;
+}
+

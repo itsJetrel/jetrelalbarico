@@ -1,0 +1,79 @@
+.main {
+    margin-left: 250px;
+    margin-top: 20px;
+    padding: 60px;
+}
+
+h2, h3 {
+    margin-bottom: 20px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+a.link {
+    text-decoration: none;
+    color: #2f855a;
+    font-weight: bold;
+}
+
+a.link:hover {
+    text-decoration: underline;
+}
+
+table {
+    width: 950px;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid #ccc;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #2f855a;
+    color: white;
+}
+
+.card-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.card {
+    width: 300px;
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    text-decoration: none;
+    color: #2f855a;
+    font-weight: bold;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    transition: 0.2s ease;
+    margin-left: 200px;
+}
+
+.card:hover {
+    background-color: #e6f5ec;
+    border-color: #2f855a;
+}
+

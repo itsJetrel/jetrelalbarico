@@ -1,0 +1,61 @@
+.main {
+    margin-left: 250px;
+    margin-top: 20px;
+    padding: 60px;
+}
+
+h2 {
+    font-size: 28px;
+    color: #2f855a;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #2f855a;
+    padding-bottom: 10px;
+    font-weight: 700;
+}
+
+label {
+    font-size: 16px;
+    margin-top: 10px;
+    display: block;
+    font-weight: 500;
+}
+
+select {
+    width: 300px;
+    padding: 10px 12px;
+    font-size: 16px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #fff;
+    transition: all 0.2s ease-in-out;
+}
+
+select:hover,
+select:focus {
+    border-color: #2f855a;
+    outline: none;
+    box-shadow: 0 0 4px rgba(47, 133, 90, 0.3);
+}
+
+table {
+    width: 950px;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid #ccc;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #2f855a;
+    color: white;
+}
+
